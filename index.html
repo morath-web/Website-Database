@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database | Materi Database</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Data<span>Base</span></div>
+
+        <nav id="navigation">
+            <a href="#home">Beranda</a>
+            <a href="#materi">Materi</a>
+            <a href="#tentang">Tentang</a>
+        </nav>
+
+        <a href="#materi" class="nav-button">Mulai Belajar →</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="label">PLATFORM PEMBELAJARAN DATABASE</span>
+
+            <h1>
+                Kenali Database,<br>
+                <span>Bangun Masa Depan.</span>
+            </h1>
+
+            <p>
+                Pelajari dasar-dasar database, SQL, tabel, relasi,
+                dan pengelolaan data dengan materi yang mudah
+                dipahami oleh siswa Rekayasa Perangkat Lunak.
+            </p>
+
+            <a href="#materi" class="primary-button">
+                Jelajahi Materi →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <div class="database-card">
+                <div class="card-header">
+                    <span>●</span> ● ●
+                    <small>database.sql</small>
+                </div>
+
+                <pre><span>CREATE TABLE</span> siswa (
+  id INT PRIMARY KEY,
+  nama VARCHAR(100),
+  kelas VARCHAR(20)
+);
+
+<span>SELECT</span> * <span>FROM</span> siswa;</pre>
+
+                <div class="result">
+                    <h4>QUERY RESULT</h4>
+                    <table>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nama</th>
+                            <th>Kelas</th>
+                        </tr>
+                        <tr>
+                            <td>01</td>
+                            <td>Andi</td>
+                            <td>XI RPL</td>
+                        </tr>
+                        <tr>
+                            <td>02</td>
+                            <td>Sinta</td>
+                            <td>XI RPL</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTIK -->
+    <section class="statistics">
+        <div>
+            <h2>06</h2>
+            <p>Materi Pembelajaran</p>
+        </div>
+        <div>
+            <h2>SQL</h2>
+            <p>Bahasa Database</p>
+        </div>
+        <div>
+            <h2>XI</h2>
+            <p>Kelas Rekayasa Perangkat Lunak</p>
+        </div>
+    </section>
+
+    <!-- MATERI -->
+    <section class="materials" id="materi">
+        <div class="section-heading">
+            <span class="label">MATERI PEMBELAJARAN</span>
+            <h2>Belajar Database <span>Lebih Mudah.</span></h2>
+            <p>
+                Pilih materi yang ingin kamu pelajari dan
+                tingkatkan pemahamanmu tentang database.
+            </p>
+        </div>
+
+        <!-- PENCARIAN -->
+        <div class="search-area">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari materi database..."
+                aria-label="Cari materi"
+            >
+        </div>
+
+        <!-- FILTER -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="dasar">Konsep Dasar</button>
+            <button class="filter-btn" data-filter="sql">SQL</button>
+            <button class="filter-btn" data-filter="lanjutan">Lanjutan</button>
+        </div>
+
+        <!-- DAFTAR MATERI -->
+        <div class="material-grid" id="materialGrid">
+
+            <div class="material-card"
+                data-category="dasar"
+                data-search="pengertian database basis data">
+                <div class="card-icon">▤</div>
+                <span class="category">KONSEP DASAR</span>
+                <h3>Pengertian Database</h3>
+                <p>
+                    Mengenal pengertian database, tujuan, fungsi,
+                    manfaat, komponen, dan contoh penerapannya.
+                </p>
+                <button class="read-btn" data-topic="database">
+                    Pelajari Materi →
+                </button>
+            </div>
+
+            <div class="material-card"
+                data-category="dasar"
+                data-search="dbms database management system">
+                <div class="card-icon purple">◈</div>
+                <span class="category">KONSEP DASAR</span>
+                <h3>Database Management System</h3>
+                <p>
+                    Memahami perangkat lunak untuk mengelola
+                    dan mengakses database.
+                </p>
+                <button class="read-btn" data-topic="dbms">
+                    Pelajari Materi →
+                </button>
+            </div>
+
+            <div class="material-card"
+                data-category="dasar"
+                data-search="tabel field record primary key">
+                <div class="card-icon orange">▦</div>
+                <span class="category">KONSEP DASAR</span>
+                <h3>Tabel, Field, dan Record</h3>
+                <p>
+                    Mengenal struktur penyimpanan data
+                    dalam database.
+                </p>
+                <button class="read-btn" data-topic="tabel">
+                    Pelajari Materi →
+                </button>
+            </div>
+
+            <div class="material-card"
+                data-category="sql"
+                data-search="sql select insert update delete">
+                <div class="card-icon green">⌘</div>
+                <span class="category">SQL</span>
+                <h3>Dasar-Dasar SQL</h3>
+                <p>
+                    Belajar perintah SQL untuk membuat,
+                    membaca, mengubah, dan menghapus data.
+                </p>
+                <button class="read-btn" data-topic="sql">
+                    Pelajari Materi →
+                </button>
+            </div>
+
+            <div class="material-card"
+                data-category="lanjutan"
+                data-search="relasi tabel foreign key">
+                <div class="card-icon pink">⛓</div>
+                <span class="category">LANJUTAN</span>
+                <h3>Relasi Antar Tabel</h3>
+                <p>
+                    Memahami hubungan antar tabel dalam
+                    database relasional.
+                </p>
+                <button class="read-btn" data-topic="relasi">
+                    Pelajari Materi →
+                </button>
+            </div>
+
+            <div class="material-card"
+                data-category="lanjutan"
+                data-search="normalisasi database">
+                <div class="card-icon yellow">◇</div>
+                <span class="category">LANJUTAN</span>
+                <h3>Normalisasi Database</h3>
+                <p>
+                    Mempelajari cara menyusun tabel agar
+                    data lebih terstruktur.
+                </p>
+                <button class="read-btn" data-topic="normalisasi">
+                    Pelajari Materi →
+                </button>
+            </div>
+
+        </div>
+
+        <p id="emptyState" class="empty-state" hidden>
+            Materi tidak ditemukan.
+        </p>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+        <div class="about-content">
+            <span class="label">TENTANG WEBSITE</span>
+
+            <h2>
+                Belajar Database<br>
+                Menjadi Lebih Mudah.
+            </h2>
+
+            <p>
+                Database merupakan website pembelajaran yang
+                dibuat untuk membantu siswa kelas XI Rekayasa
+                Perangkat Lunak memahami materi database.
+
+                Website ini dikembangkan menggunakan HTML,
+                CSS, dan JavaScript sebagai project akhir semester.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="logo">Data<span>Base</span></div>
+
+        <p>
+            © <span id="year"></span> Database
+            Project Akhir Semester XI RPL.
+        </p>
+
+        <a href="#home">Kembali ke atas ↑</a>
+    </footer>
+
+    <!-- MODAL MATERI -->
+    <div class="modal" id="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog"
+            aria-modal="true" aria-labelledby="modalTitle">
+
+            <button class="close-btn" id="closeModal"
+                    aria-label="Tutup">×</button>
+
+            <h2 id="modalTitle">Judul Materi</h2>
+
+            <div id="modalBody"></div>
+
+            <button class="primary-button" id="doneButton">
+                Selesai Membaca
+            </button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
